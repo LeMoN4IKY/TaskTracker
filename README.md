@@ -2,6 +2,11 @@
 
 Современное офлайн-приложение для управления задачами на Android. Реализовано на базе **Jetpack Compose** и локальной базы данных **Room 3** с соблюдением принципов **Clean Architecture** и **SOLID**.
 
+<p>
+  <img src="screenshots/tasks.png" height="540" alt="Список задач">
+  <img src="screenshots/create-task.png" height="540" alt="Создание задачи">
+</p>
+
 ## Функциональность
 
 * **Реактивный список задач:** автоматическое обновление UI в реальном времени при любых изменениях в базе данных через Kotlin `Flow`.
@@ -32,7 +37,7 @@ com.example.tasktracker
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/LeMoN4IKY/TaskTracker.git
    ```
 2. Откройте проект в **Android Studio**.
 3. Дождитесь синхронизации **Gradle** и запустите приложение на эмуляторе или физическом устройстве (Android 8.0+).
